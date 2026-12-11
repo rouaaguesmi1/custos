@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+data/*.db*
+dist/
+frontend/out/
+build/
+*.spec
+frontend/AGENTS.md

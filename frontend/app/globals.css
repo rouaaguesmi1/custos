@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@theme inline {
+  --color-bg: #080d18;
+  --color-surface: #101827;
+  --color-raised: #162033;
+  --color-line: rgb(148 163 184 / 0.13);
+  --color-ink: #e6edf7;
+  --color-muted: #8493ab;
+  --color-cyan: #22d3ee;
+  --color-blue: #4f8cff;
+  --color-crit: #f0616d;
+  --color-high: #f2894e;
+  --color-warn: #f2b84b;
+  --color-ok: #4cc38a;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html { color-scheme: dark; }
+body {
+  background:
+    radial-gradient(900px 500px at 8% -10%, rgb(34 211 238 / 0.11), transparent 60%),
+    radial-gradient(800px 500px at 100% 0%, rgb(79 140 255 / 0.09), transparent 60%),
+    var(--color-bg);
+  background-attachment: fixed;
+  color: var(--color-ink);
+  min-height: 100vh;
+}
+:focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 2px; }
+select, input, textarea { color-scheme: dark; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: rgb(148 163 184 / 0.2); border-radius: 8px; }
+.react-flow { --xy-background-color: transparent; }
+.react-flow__handle { opacity: 0; }
+.react-flow__controls-button { background: var(--color-raised); border-color: var(--color-line); fill: var(--color-ink); }
+.react-flow__attribution { background: transparent; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
