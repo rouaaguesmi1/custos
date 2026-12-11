@@ -1,4 +1,4 @@
-# CUSTOS — Autonomous Cybersecurity Intelligence
+# CUSTOS : Autonomous Cybersecurity Intelligence
 
 A local, human-supervised security monitoring app with a six-agent LangGraph investigation workflow. It analyses **your own logs**: live Windows event logs from this computer, or log files you drop in. Synthetic sample data is available for exploring and is always labelled "sample". CUSTOS never changes a system by itself: approving a response action gives you the exact steps to apply.
 
